@@ -2,8 +2,9 @@
 Category: Location
 Geography: Settlement
 Location: Sword Coast North
+Tags:
+  - settlement/village
 ---
-#settlement/town
 # Summary
 A rugged Atlantic-European frontier town: green hills, pine forest, wet summers, cold rainy winters, occasional snow, and mountains looming nearby. Village northeast of [[Leilon]]. Road that runs from the High Road to [[Triboar]] turns into a trail.
 
@@ -122,6 +123,11 @@ Located at the [[#Miner's Exchange]]. Main source of town's income. Yearly membe
 - **Series A Funding**. Mines will fund the keep rebuild. Night watchmen duties.
 - **After lord is established**. Taxes on wealth or request for services (paid, but lesser amounts) such as clearing out nearby monster nests.
 - **Local businesses**. Monthly audit by **The Count**.
+## Guard Duty
+- Residents are expected to serve guard duty (or pay for a guard in the form of taxes) every month.
+- Back the sheriff up.
+- Role: alert the town of crimes in progress — civic duty calls for backup.
+- Monster/bandit attack = everybody hide.
 
 # Subsistence
 - **Main crops**: oats, barley, potatoes, peas/beans, turnips and cabbage.
@@ -135,3 +141,19 @@ Located at the [[#Miner's Exchange]]. Main source of town's income. Yearly membe
 **Leilon → Phandalin**: Grain, salt, preserved food, wine/beer, manufactured goods, luxury goods.
 
 **Phandalin → Leilon**: Ore, precious metals, hides, furs and other valuable frontier products.
+
+# Trades by population
+*From Medieval Demographics Made Easy*
+
+Shoemakers | 150
+Furriers | 250
+Maidservant | 250
+Tailors | 250
+Barbers | 350
+Jewellers | 400
+Taverns | 400
+Old-clothes | 400
+Pastrycooks | 500
+Masons | 500
+Carpenters | 550
+Weavers | 600

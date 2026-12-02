@@ -224,6 +224,7 @@ The [[Iarno Albrek|Illusive Man]] promises to help locate [[Erynel]] in exchange
 ## Arc 2 | Promise of the Premise
 - [ ] Gather the other Relics?
 	- [ ] [[Hellish heart]] ^obtain-relic2
+	- [ ] Platinum
 ## Arc 3 | A Major Victory (Midpoint)
 - [ ] Relic 3 — Acquire Tome of the Angels ^obtain-tome
 	- Location: [[Omphalos]].
@@ -293,9 +294,9 @@ Billy Bob has purchased 60 longhorns and 20 mules in [[Longsaddle]]. He guards t
 	- **Quest giver**: Billy Bob
 	- **Escorts**: Trail boss, 5 cowboys, muleteer, all in horses. Cook in wagon.
 	- **Turn in**: Bobby Bill
-	- **Reward**: 50 GP up front + 200 GP on successful delivery.
+	- **Reward**: 40 GP up front + 160 GP on successful delivery.
 ## Griffon Grief
 Follows the Witcher 3 quest.
 - [ ] Clear the [[Griffon]] nest near [[Longsaddle]]
 	- **Turn in**: Ardanac Harpell
-	- **Reward**: 
+	- **Reward**: Cows from auction

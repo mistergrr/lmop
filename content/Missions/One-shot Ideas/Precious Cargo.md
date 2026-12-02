@@ -1,10 +1,16 @@
+---
+Category: Quest
+Location: 
+tags:
+  - randomEvent
+---
 A merchant by the road asks the party for help. Says their horse got spooked and ran off road into the **swamp**. The horse got stuck in the muck and sent him flying. **Monsters** crawled out of the bog and ate his horse, hooves and all.
 
 # Objectives
 Retrieve the lost merchandise, specifically a small box that was on the cart. 20 silver reward.
 
 # Characters
-**Merchant**. Wears a short sword, longbow and leather armour.
+**Merchant**. Wears a short sword, longbow and leather armour. Horse nearby.
 - *Scout who killed the real merchant, but was chased off by the monsters.*
 - *Wants to bring health potions back to poor hamlet, where the elderly are sick and dying without aid.*
 
@@ -45,7 +51,7 @@ Retrieve the lost merchandise, specifically a small box that was on the cart. 20
 
 # Scout
 **AC** 13, **HP** 16 (3d8+3). **CR** 1/2 (100xp)
-STR 0, DEX +2, CON +1, INT 0, WIS +1, CHA 0
+**Save**: +2, +1, +0
 **Skills**: Stealth +6
 
 **Shortsword (x2)**. +4; 5 (1d6+2) piercing.

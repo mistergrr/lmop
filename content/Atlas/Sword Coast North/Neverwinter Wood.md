@@ -49,3 +49,17 @@ Ettercap, Displacer Beast, Corpse Flowers, Rot Trolls, Eladrin (any season), Ogr
 4. **NPC**: (1) [[Owlbear Grylls]], (2) merchant, (3) lost adventurers, (4) druids, (5) Rob Boss (painter), (6) Barbas the dog.
 5. **Hazard** (d8 damage): (1) forgotten trap, (2) falling tree, (3) mudslide, (4) wildfire, (5) lightning storm  (6) hallucinogenic fog.
 6. **Monument**: (1) otherworldly fire pillar (2) runescribed elven domination arch (3) flooded divine ruin, (4) flying earthmote, (5) cracked goblinoid antimagic tower, (6) ancient undead battlefield
+# Locations
+```base
+filters:
+  and:
+    - 'Category == "Location"'
+	- 'list(location).contains(this.file)'
+views:
+  - type: table
+    name: Locations
+    order:
+      - file.name
+	  - geography
+      - location
+```

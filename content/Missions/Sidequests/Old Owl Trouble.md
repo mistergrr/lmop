@@ -1,3 +1,9 @@
+---
+Category: Quest
+Location: "[[Old Owl Well]]"
+tags:
+  - 
+---
 # Location
 [[Old Owl Well]]
 

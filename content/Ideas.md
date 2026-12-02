@@ -11,6 +11,7 @@
 - Boon: (PB/rest) On miss, immediately attack again (no sneak damage).
 
 [[Jargen “Barabbas” Crudd|Barabbas]]
+- Money to buy upgrade
 - Loot
 - _Restrain_ against him.
 - "Oath of Vengeance" Paladin comes after him
@@ -90,6 +91,7 @@
 - Sundial-style calendar. Rotate rings to match date (WuWa)
 	- Number + Cardinal directions
 	- Feng shui directions (black tortoise north, red phoenix south, green dragon east, white tiger west)
+- Alchemical recipes
 
 # Player Survey on What to Focus On
 1. Main plot A (Glasstaff)

@@ -11,6 +11,7 @@ tags:
   - noble
 ---
 ![[Dorian 1.jpg]]
+[[Elf Race#Moon Elves|Sun Elf]] evocation wizard.
 **Age**: x years old.
 **Lifespan**: 750 years
 ᚴᛅᛚᛏᚬᛦ — Galdor

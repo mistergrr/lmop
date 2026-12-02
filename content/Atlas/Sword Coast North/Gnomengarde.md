@@ -2,8 +2,10 @@
 Category: Location
 Geography: Settlement
 Location: Sword Mountains
+Tags:
+  - settlement/village
+  - cave
 ---
-#settlement/village
 The caves of Gnomengarde are carved into the base of a mountain southeast of [[Phandalin|Phandalin]], around a narrow waterfall. The rock gnome wizards who occupy these caves form strategic alliances with their human and dwarf neighbours as needs warrant. Reclusive and secretive, the gnomes craft minor magic items and useful, nonmagical inventions to pass the time. In these endeavours, their failures outnumber their successes. They seldom stray far from home, subsisting largely on the mushrooms that grow on misty islands outside their caves.
 
 Gnomengarde has two married kings who rule in tandem—[[King Gnerkli|Gnerkli]] and [[King Korboz|Korboz]].

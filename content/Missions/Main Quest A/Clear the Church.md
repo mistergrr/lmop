@@ -165,6 +165,8 @@ Clear them out so that the place may be reconsecrated. Players don't need to rec
 ## A23. Church.
 >**North transept** has table of things. **South transept** has stairs. **Youth Leader**, surrounded by **cultists** conducting summoning **ritual** that involve sacrificing [[Harpell]] on the **altar**. 2d4 rounds.
 
+>"Laas Yah Nir" is the Aura Whisper thuum. "Life, Seek, Hunt"
+
 - **North transept**. Silver chalice inlaid with lapis lazuli, flask of **Holy Water**.
 - **South transept**. Stairs lead up to [[#A25 Abbott's Quarters]].
 - **Altar**. Draconic writing across the front. Command word "*Laas Yah Nir*" to open; (DC 15 STR) Move altar.

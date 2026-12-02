@@ -54,4 +54,16 @@ d8 | Encounter
 5 | **Spore-Speaker Vluk** the myconid that grows prophetic fungi on his back. Eating a cap grants a vision or clue... but they come with side effects
 6 | **Sleeping Stone Giant**. Wounded and in deep magical sleep, being tended by a pair of dryads who beg the party not to disturb it.
 # Locations
-![[sources.base#Locations (Local)]]
+```base
+filters:
+  and:
+    - 'Category == "Location"'
+	- 'list(location).contains(this.file)'
+views:
+  - type: table
+    name: Locations
+    order:
+      - file.name
+	  - geography
+      - location
+```

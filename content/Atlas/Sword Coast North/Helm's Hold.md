@@ -2,8 +2,9 @@
 Category: Location
 Geography: Settlement
 Location: Sword Coast North
+Tags:
+  - settlement/city
 ---
-#settlement/city
 24 mi southeast of the city of [[Neverwinter]]
 70mi north of [[Phandalin|Phandalin]] via road or 50mi. direct
 

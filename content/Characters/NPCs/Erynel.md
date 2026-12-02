@@ -1,6 +1,6 @@
 ---
 aliases: Loverboy
-Race: Half Elf
+Race: Celadrin
 Class: 
 Background:
 ---
@@ -9,14 +9,19 @@ Background:
 **Voice**: 
 **Description**: 
 - Lover of [[Dorian of Galdor]].
-- Bastard trapped between humans and elves.
+- Bastard trapped between celestials and elves.
+- Bronze skin, black hair.
 - Sold into slavery for his heinous act of seducing a royal Prince into abomination.
 - Mother: Caramyne
 	- General to King Belion's army.
 	- Executed by King Belion
-- Father: A Shiradi celestial from Arvandor in [[Arborea]]
+- Father: A **Shiradi** celestial from Arvandor in [[Arborea]]
+	- Fought against [[King Belion]] and his people were wiped out.
 - A curse prevents him from speaking of his celestial heritage.
-- 
+## Celadrin Ancestry
+- [[Celadrin Race|Celadrins]] are born from the union of elves and eladrins (usually fire) — Erynel's case, Shiradi.
+- S9 D11 Co12 I10 W8 Ch13
+- Considered an elf, with resist acid, cold, lightning. Immune petrify.
 # Goals
 - Take revenge on [[King Belion]]
 - Return to [[Galdor]] to reunite with [[Dorian of Galdor|Dorian]]

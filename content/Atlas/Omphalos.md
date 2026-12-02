@@ -2,6 +2,8 @@
 Category: Location
 Geography: Settlement
 Location: Underdark
+Tags:
+  - settlement/city
 ---
 #settlement/city
 Ancient dwarven city underground. Means "navel"

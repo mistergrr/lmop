@@ -3,7 +3,7 @@ aliases:
   - Barabbas
   - Gabagool
   - Gabagool Dadson
-Race: Hobgoblin
+Race: "[[Hobgoblin]]"
 Class: Fighter
 Subclass: Battlemaster
 Background:
@@ -14,6 +14,8 @@ Titles:
 # Gamer Type
 - Min-maxer. Give chance to use cool abilities.
 - Actor. 
+
+[[Hobgoblin]] battlemaster fighter.
 # Background
 - Born in the **slums** of [[Mintarn]]
 - **Clanless** runt left to fend for himself.

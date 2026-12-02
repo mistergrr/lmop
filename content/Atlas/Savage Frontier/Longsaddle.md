@@ -27,7 +27,7 @@ Home to the Harpell family — produced a number of influential mages in the Nor
 **Militia**: Longriders (ranch-hands) from surrounding estates can be summoned to form a militia of 100 men. Most fight with spear, bow or lariat (lasso).
 # Notable Locations
 ## The Gilded Horseshoe
-Noted for hospitality and defensible wooden palisade.
+Noted for hospitality and defensible wooden palisade. Brightly lit by magic.
 - Old feed barn (drafty). Tack up old bedsheets and furs to cut the worst winds.
 - Run by "**Trappy Snulgers**" and his 16 daughters.
 ## Nalathar's Fine Stirrups & Sundries
@@ -87,7 +87,7 @@ Current village elder is Ardanac Harpell, the son of Adanac. Only Harpell bother
 	- Opened the inn to give cattle buyers a warm place to stay and a stable for horses.
 	- 
 - **Nalathar Druyn** runs [[#Nalathar's Fine Stirrups & Sundries]].
-- **Bamall Ostever** of [[#Ostever's Slaughterhouse]]. Portly human male. Apron smeared with blood. Blubous red nose.
+- **Bamall Ostever** of [[#Ostever's Slaughterhouse]]. Portly human male. Apron smeared with blood. Bulbous red nose.
 	- Firmly denies serving goblin meat. Goes a bit over the top about it.
 	- *Old home was destroyed by goblins.*
 	- *Grinds goblins and orcs into sausages.*

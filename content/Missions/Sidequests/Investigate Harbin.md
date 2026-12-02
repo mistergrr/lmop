@@ -1,3 +1,9 @@
+---
+Category: Quest
+Location: "[[Phandalin]]"
+tags:
+  - investigation
+---
 # Mission
 Find a way into [[Harbin Wester]]'s home and find any incriminating evidence against him. Feel free to loot the place, but if they take too much, he'll know. Infiltrate and avoid killing. The key is discretion.
 # Location
