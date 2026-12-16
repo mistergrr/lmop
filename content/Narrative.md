@@ -71,14 +71,12 @@ The [[Iarno Albrek|Illusive Man]] promises to help locate [[Erynel]] in exchange
 	- Location: [[Omphalos]]
 	- Fragments of copies have been in circulation, but this is the most complete collection.
 	- The tome's name is kept secret until the party acquires it (skill check to ascertain the name/purpose). But it does give off creepy vibes. Save this for last. If they read the book (written in infernal), they find out its purpose.
-## 8. Bad Guys Close In
-Thieves and assassins are trying to steal the tome.
-## 9. All is Lost
-The [[The Angels' Tome]] is stolen or given to the messenger. Either way, whoever takes it gives it to the [[Iarno Albrek|Illusive Man]].
-## 10. Dark Night of the Soul
-They discover that their patron was [[Iarno Albrek]] all along and he plans on using [[Erynel]] as a sacrifice to bring his daughter back from hell.
-## 11. Finale (Break into Act 3)
-The party heads back to the [[church]] to stop [[Iarno Albrek|Glasstaff]] to rescue [[Erynel]] and prevent whatever he's summoning.
+- [[The Black Spider]] wants to prepare an army to retake [[Omphalos]]. Suggests the party do the same. Return here later.
+## Dark Night of the Soul
+It's revealed that their patron was [[Iarno Albrek]] all along. He and [[Erynel]] send an invitation to witness what they've been up to. They plan on using [[Erynel]] as a sacrifice to bring Deuteronomy back from hell. Erynel will unlock his true potential as a celestial and the party will have to help get him out of [[Mount Celestia|Celestia]].
+## Finale (Break into Act 3)
+The party head back to the [[church]] to meet [[Iarno Albrek|Glasstaff]] and [[Erynel]] and make a decision. If the party decide to help, [[Ashmadai]] attack.
 [[Ritual of the Angels]]
 # Narrative Arc 3 | Tier 3
-**BBEG**: 
+Rescue [[Erynel]] from [[Mount Celestia|Celestia]] and end [[King Belion|King Belion's]] rule.
+**BBEG**: [[King Belion]]

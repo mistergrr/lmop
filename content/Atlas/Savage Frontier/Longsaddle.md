@@ -30,6 +30,7 @@ Home to the Harpell family — produced a number of influential mages in the Nor
 Noted for hospitality and defensible wooden palisade. Brightly lit by magic.
 - Old feed barn (drafty). Tack up old bedsheets and furs to cut the worst winds.
 - Run by "**Trappy Snulgers**" and his 16 daughters.
+> Dorian ends up in a room where [[Erynel]] left a poem.
 ## Nalathar's Fine Stirrups & Sundries
 A fine smithy that specialized in accessories for steeds. **Nalathar Druyn**.
 
@@ -93,13 +94,13 @@ Current village elder is Ardanac Harpell, the son of Adanac. Only Harpell bother
 	- *Grinds goblins and orcs into sausages.*
 # Rumours
 _Six rumours: two truths, two half-truths, two false_
-- **Haversham and Cadmonton Harpell** went to investigate the [[Temple of Bahamut]] but haven't returned.
+- **Haversham and Cadmonton Harpell** went to investigate the [[Temple of Bahamut]] 4-5 days ago but haven't returned.
 	- Other town members have also gone missing. They happen to be the ones who frequent the [[Temple of Bahamut]]
 - [[Erynel]] was seen here, about a month ago.
-	- Erynel Poem ![[Erynel#^beggar]]
+	- Erynel Poem ![[Erynel#^enraged]]
 - Ostever's Slaughterhouse serves goblin meat.
 - The [[Harpell]] family is experimenting with shrinking animals to miniature sizes. They hope to breed them as stable species at the smaller size, to allow for maximum food use and minimal feed consumption. A furious private debate is currently raging within the family over the morality of such tampering with natural forces, but the research continues. To this date, few of the results, known as minimals, have been released onto the market.
-- Griffons living nearby have slain the residents of several farmholds. Preying upon cattle, horses and longriders who stray too far from local ranches.
+- Beasts living nearby have slain the animals of several farmholds. Preying upon cattle, horses and longriders who stray too far from local ranches.
 - Orc and Griffon tribe Uthgardt raid the herds.
 
 # Quest Hooks

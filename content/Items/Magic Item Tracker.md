@@ -73,7 +73,11 @@ Also see [[Magical Relics]]
 - [ ] DCC _Levitate_ scroll
 - [ ] DCC _Magic Shield_ scroll
 ## Very Rare (1)
+- [ ] [[Ammunition of Slaying]]
 - [ ] [[Black Obsidian Mirror]]
+- [ ] [[Lingering Poison]]
+- [ ] [[Potion of Flying]]
+- [ ] [[Potion of Speed]]
 - [x] [[Potion of Vitality]]
 
 # Boons & Skills

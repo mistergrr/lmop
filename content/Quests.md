@@ -211,16 +211,17 @@ Tier 2
 - [ ] Retrieve [[Amulet of Focus]] ^obtain-relic1
 	- Location: [[Goblin Gully]]
 		- On the body of the wizard, Flangdar
-	- **Reward**: Gems worth 200gp. Info on [[Iarno Albrek|Glasstaff]]
-		- Had a son, [[Deuteronomy Albrek]], who died. Hasn't been the same since. Blames himself for not being able to protect his son.
-		- Seen travelling with [[Erynel]] as companion
+	- **Reward**: Gems worth 200gp. [[Ammunition of Slaying]], [[Potion of Flying]], [[Lingering Poison|Lingering Poison III]] (ingested), [[Potion of Giant Strength]], [[Potion of Speed]]
+		- Info on [[Iarno Albrek|Glasstaff]]
+			- Had a son, [[Deuteronomy Albrek]], who died. Hasn't been the same since. Blames himself for not being able to protect his son.
+			- Seen travelling with [[Erynel]] as companion
 - [ ] [[Clear the Church]] ^clear-church
 	- Location: [[Temple of Bahamut]]
 	- Tasks: 
 		- Cultists have taken over. Clear them out so that the place may be reconsecrated.
 		- [ ] Retrieve [[Black Obsidian Mirror]]
-	- **Reward**: 200gp, [[Mace of the Spirit, +1]]
-The [[Iarno Albrek|Illusive Man]] promises to help locate [[Erynel]] in exchange for their services. 
+	- **Reward**: 200gp, [[Mace of the Spirit, +1]], REWARD EVERYONE WITH COOL SHIT
+[[Iarno Albrek|The Illusive Man]] promises to help locate [[Erynel]] in exchange for their services. 
 ## Arc 2 | Promise of the Premise
 - [ ] Gather the other Relics?
 	- [ ] [[Hellish heart]] ^obtain-relic2
@@ -280,12 +281,9 @@ The party heads back to the [[church]] to stop [[Iarno Albrek|Glasstaff]] and re
 	- **Quest giver**: Helga Løderr
 	- **Reward**: Location of [[Library of Whispers]]
 ## Halloween 2026
-- [ ] [[Frankstein's Perfect Creation]]
-## Hag's Bargain
-The hag will help get [[Erynel]] in exchange for something.
-- [ ] Make the deal
+- [x] [[Frankstein's Perfect Creation]]
 ## Rescue Harpell
-- [ ] Save Haversham Harpell from the cultists at [[Temple of Bahamut]]
+- [ ] Save Haversham and Cadmonton Harpell from the cultists at [[Temple of Bahamut]]
 	- **Quest giver**: Ardanac Harpell
 	- **Reward**: Gentle Repose spell scroll
 ## Phandalin Cattle Run
@@ -296,7 +294,7 @@ Billy Bob has purchased 60 longhorns and 20 mules in [[Longsaddle]]. He guards t
 	- **Turn in**: Bobby Bill
 	- **Reward**: 40 GP up front + 160 GP on successful delivery.
 ## Griffon Grief
-Follows the Witcher 3 quest.
+Follows the Witcher 3 quest. [[Beast of Longsaddle]]
 - [ ] Clear the [[Griffon]] nest near [[Longsaddle]]
 	- **Turn in**: Ardanac Harpell
 	- **Reward**: Cows from auction

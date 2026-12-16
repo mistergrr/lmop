@@ -21,7 +21,7 @@ Heavy infantry. Roman legion.
 - Longbow/crossbow
 - Pike
 # Kobolds
-[[Kobold Sniper]]
+[[Kobold]]
 Ewoks/Viet Cong
 - Sling
 - Gladius + shield

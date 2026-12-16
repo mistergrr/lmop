@@ -29,7 +29,7 @@ Day:
 - [[Torm]]
 ## Relevant Monsters
 - [[Restless Dead]]  
-- [[Kobold Sniper]]
+- [[Kobold]]
 - [[Arboreal Bruiser]]
 - [[Rift Strider]]
 ## Rewards
@@ -81,7 +81,7 @@ Through the next doorway, the party find themselves in an arena. [[Torm]] says t
 ### Wave 1
 [[Richtor Helmsley III|Richtor]] stands by the relic as the last line of defence. The others set up in various positions around the arena.
 
-The first wave are  2x [[Kobold Sniper]], 3x [[Restless Dead]]. The kobolds climb a tower and start shooting from high ground. One of them hits [[Eldina Tosscobble|Eldina]] with a crossbow bolt, while the other hits the relic.
+The first wave are  2x [[Kobold]], 3x [[Restless Dead]]. The kobolds climb a tower and start shooting from high ground. One of them hits [[Eldina Tosscobble|Eldina]] with a crossbow bolt, while the other hits the relic.
 
 [[Thia Galanodel|Thia]] casts *Acid Splash,* hitting all three zombies. [[Dorian of Galdor|Dorian]] follows up with an up spelled *magic missile* to each of them, hitting one twice and killing it. [[Grrurika]] speaks a *Healing Word* to heal [[Eldina Tosscobble|Eldina]]. [[Eldina Tosscobble|Eldina]] shoots a zombie dead and [[Fang]] kills another. [[Thia Galanodel|Thia]] finishes off the kobolds with *Magic Missiles*
 
@@ -102,7 +102,7 @@ Same as the previous wave, but with an [[Arboreal Bruiser]] stomping into the ar
 
 The zombies rush for [[Grrurika]] again. They hit her, but she manages to keep concentration on her spell. The [[Rift Strider]] summons more undead minions. [[Thia Galanodel|Thia]] casts *Acid Splash* on the new group of undead minions, killing one of them for good. [[Dorian of Galdor|Dorian]] kills a couple more with *Magic Missile*. 
 
-The [[Kobold Sniper|kobolds]] shoot at [[Grrurika]] and the relic, both hitting their targets. [[Eldina Tosscobble|Eldina]] shoots a zombie dead and stealths up again. [[Grrurika]] gets her *Spiritual Weapon* out, nearly killing a kobold. The [[Rift Strider]] opens a rift and bolsters the health of the kobolds, two zombies, and the [[Arboreal Bruiser]].
+The [[Kobold|kobolds]] shoot at [[Grrurika]] and the relic, both hitting their targets. [[Eldina Tosscobble|Eldina]] shoots a zombie dead and stealths up again. [[Grrurika]] gets her *Spiritual Weapon* out, nearly killing a kobold. The [[Rift Strider]] opens a rift and bolsters the health of the kobolds, two zombies, and the [[Arboreal Bruiser]].
 
 One of the zombies rushes to the relic, but [[Richtor Helmsley III|Richtor]] strikes it down. [[Thia Galanodel|Thia]] takes another minion out with *Words of Radiance.* [[Dorian of Galdor|Dorian]] hit the bruiser with *Chromatic Orb,* which bounces and kills a kobold. [[Eldina Tosscobble|Eldina]] hits the bruiser from stealth, but it seems resistant to her bolt.
 

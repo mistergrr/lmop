@@ -1,17 +1,18 @@
-# Iarno Albrek (Glasstaff)
+# ACT 1 — Nezznar | Redeemable
+[[The Black Spider]]
+
+![[The Black Spider#Goals]]
+# ACT 2 — Iarno Albrek (Glasstaff) | Schemer
 [[Iarno Albrek]]
 
 ![[Iarno Albrek#Role in Story]]
 
-# Nezznar
-[[The Black Spider]]
-
-![[The Black Spider#Goals]]
-# Matron Mother of House Zauvirr
+# ACT 3 — King Belion | Conquerer
+![[King Belion#Secrets]]
+# ACT 4 — Matron Mother of House Zauvirr | Malevolent
 ![[Matron Mother Quelaag Zauvirr#Distinguishing Trait]]
 
-# King Belion
-![[King Belion#Secrets]]
+# ACT 5 — Aboleth/Mind Flayers | Beyonder
 
 # Villain Backup Plans
 1. Make a pact with a devil

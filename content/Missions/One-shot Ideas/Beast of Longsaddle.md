@@ -35,7 +35,7 @@ Cattle, elk, and equine bones, mutilated human **body**, **griffon corpse**
 - See the herbalist or DC 15 Lore check to use **Buckthorn**
 
 >Cries from fields below
-## Fields
+## Orc Camp
 The male griffon attacks a band of 7 **orcs**, eviscerates them. Their two horses killed but not eaten.
 - **Orc loot**
 	- 304cp, 69gp | 25gp jewellery: medallion, ring, armlet, buckle | [[Scroll of Protection from Lycanthropes]], [[Rod of Cancellation]]

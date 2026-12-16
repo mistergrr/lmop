@@ -25,20 +25,20 @@ Defend a relic while waves of enemies attempt to breach the group’s defences. 
     The Battlemaster inspires their allies, giving them an edge in the battle through well-timed commands. Success grants the **party advantage** on their next set of actions or rolls.
 ## Enemies:
 1. [[Restless Dead]]
-2. [[Kobold Sniper]] 
+2. [[Kobold]] 
 3. [[Arboreal Bruiser]]
 4. [[Rift Strider]]
 ### Wave 1: Initial Assault
-- 2x [[Kobold Sniper]]
+- 2x [[Kobold]]
 - 3x [[Restless Dead]]
 ### Wave 2: Reinforcements Arrive
-- 2x [[Kobold Sniper]]
+- 2x [[Kobold]]
 - 3x [[Restless Dead]]
 - 1x [[Rift Strider]]
 ### Wave 3: The Final Push
 - 1x [[Arboreal Bruiser]]
 - 1x [[Rift Strider]]
-- 2x [[Kobold Sniper]]
+- 2x [[Kobold]]
 - 3x [[Restless Dead]]
 ## Victory and Failure Conditions:
 - **Victory:** Survive all waves with minimal damage to the relic.

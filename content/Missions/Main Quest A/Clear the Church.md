@@ -12,10 +12,6 @@ Cultists conduct rituals to **summon** fiends. Involves extensive bloodletting. 
 
 Clear them out so that the place may be reconsecrated. Players don't need to reconsecrate — only clear.
 
->The church ground cover 20 hectares, mostly farmland. A field of hay lays cut and drying.  Other fields a month or two from harvest.Carcasses of five dairy cows, three calves and an ox lie slain.
-
->The church itself has seen better days, showing overgrowth and wear.
-
 **Bonus**: Find and return [[Black Obsidian Mirror]] — Acts as crystal ball that can scry other planes.
 
 # NPCs
@@ -53,7 +49,7 @@ Clear them out so that the place may be reconsecrated. Players don't need to rec
 	- **For Turning in mirror**: [[Mace of the Spirit, +1]]
 - **For saving Harpell**: Gentle Repose spell scroll
 # Secrets
-- Harpell has been taken for **ritual**.
+- Cadmonton was killed. Haversham has been taken for **ritual**.
 - Cultists are using their magic to try summon [[Asmodeus]], himself.
 - The real treasures are kept in the crypts under the altar.
 - [[Iarno Albrek]] was here with [[Erynel]], learning about [[Bahamut]]. They fled during the attack.
@@ -77,6 +73,10 @@ Clear them out so that the place may be reconsecrated. Players don't need to rec
 4 | Wood box | (1) shrunken head, (2) jade elephant, (3) chalk, (4) candles
 # Areas
 ![[Longsaddle-Abbey.jpg]]
+## Approach
+>The church ground cover 20 hectares, mostly farmland. A field of hay lays cut and drying.  Other fields a month or two from harvest. Carcasses of five dairy cows, three calves and an ox lie slain.
+
+>The church itself has seen better days, showing overgrowth and wear.
 ## A1.	Gatehouse.
 >Two-story stone structure. Open gateway. Statue of dragon and plaque, reading “Bahamut” in draconic. Guarded by 2 [[Devils#Spined Devil|Spined Devils]] and 2 **Cult Fanatics**.
 - **Spined Devils**. Stand in second-story windows. Shoot from cover.
@@ -198,7 +198,7 @@ If the leader takes damage, concentration check (DC 10 or half damage taken, whi
 	- **AC** 13, **HP** 35; **Spd** 40ft. **Resist** Acid.
 	- **Claw (x2)**. +5; 6 (1d6+3) slashing.
 	- **Acid Breath (3/day)**. DC 13 DEX save; 15ft cone or 30ft line; 11 (2d10) acid or half.
-	- **Reward for Saving**: [[Raulothim's Psychic Lance Trinket]]
+	- **Reward for Saving**: [[Raulothim's Psychic Lance Trinket]], Restorative prayer (safe rest effects), Healing surge boon (24hrs) (1/rest). As an action, spend up to 1/2 hit point dice pool to heal.
 - Monks: [[#Dragonborn Names]]
 ## A25 Abbott's Quarters
  >Signs of struggle — beds overturned, blood splatters. **Belongings** fill room. **Stairs** on north end.

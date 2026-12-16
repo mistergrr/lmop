@@ -61,6 +61,7 @@
 - "The Count" — town accountant who is totally not a vampire.
 -  _Gambit_ uses Uno cards as spell cards.
 - Goblin named "Queef."
+- [[Asmodeus]] or Graz'zt invoking the Law of Surprise
 # Enemies
 - [[Lt. Trike]] tamed the Basilisk and took the [[Horn of Blasting]]. Lepidopterophobic goblin dancer is right-hand man.
 - Tank needs legendary resistances.
@@ -69,7 +70,7 @@
 - Viktor Frankenstein and his flesh golem.
 - Endermen. Zombie pigmen + nether portal.
 - Big Daddy (Shield Guardian) and Little Sister.
-- Vietcong style enemies.
+- "The first was like a lion and it had the wings of an eagle. I watched until its wings were torn off and it was lifted up from the ground so it stood on two feet like a human being and the mind of a human was given to it." Daniel 7:2
 # Christmas
 - Gnome Alone — check in on child left behind, house is trapped.
 # brad's christmas one shot

@@ -83,7 +83,7 @@ Background:
 >Nothing compares to what I have since lost.
 >To be with Him, I'll bear whatever cost.
 >
->E — The Beggar^beggar
+>E — The Beggar ^beggar
 
 - [ ] **Cursed Blessings**
 >My only love, sprung from my only hate!
